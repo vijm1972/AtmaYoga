@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Ātma Yoga | Premium Studio • Mumbai</title>
+  <!-- SEO Meta -->
+  <meta name="description" content="Premium yoga studio in Mumbai offering authentic classes for all levels. Join our urban wellness community." />
+  <meta name="keywords" content="yoga mumbai, premium yoga, indian yoga studio, wellness classes, hatha, vinyasa" />
+  <link rel="canonical" href="https://atmayoga.in" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ātma Yoga – Urban Wellness Studio" />
+  <meta property="og:description" content="Elevate your practice in the heart of Mumbai. Premium classes, expert instructors." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://atmayoga.in" />
+  <!-- Schema (structured data) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Ātma Yoga Studio",
+      "image": "https://images.pexels.com/photos/8436682/pexels-photo-8436682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "42, Pali Hill, Bandra West",
+        "addressLocality": "Mumbai",
+        "addressRegion": "MH",
+        "postalCode": "400050",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-9876543210",
+      "openingHours": "Mo-Su 06:00-21:00",
+      "priceRange": "₹₹"
+    }
+  </script>
+  <!-- Google Fonts (minimal luxury) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <!-- FontAwesome (line icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #faf7f2; /* soft beige */
+      color: #1e1e1e;
+      scroll-behavior: smooth;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* Glassmorphism + rounded corners */
+    .glass {
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 32px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 38px;
+      border-radius: 60px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      transition: all 0.25s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      background: #2d5a3e; /* emerald */
+      color: white;
+      box-shadow: 0 8px 20px rgba(45, 90, 62, 0.25);
+    }
+    .btn:hover {
+      background: #1f452b;
+      transform: scale(0.98);
+      box-shadow: 0 12px 28px rgba(45, 90, 62, 0.35);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #2d5a3e;
+      color: #2d5a3e;
+      box-shadow: none;
+    }
+    .btn-outline:hover {
+      background: #2d5a3e;
+      color: white;
+    }
+    /* sticky nav */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(255, 252, 248, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.02);
+      padding: 12px 0;
+    }
+    .nav-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.6rem;
+      letter-spacing: -0.5px;
+      color: #1e1e1e;
+    }
+    .logo span { color: #2d5a3e; }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: #2d5a3e; }
+    .nav-actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .nav-actions i { font-size: 1.2rem; color: #2d5a3e; }
+
+    /* hero */
+    .hero {
+      padding: 40px 0 60px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 0 0 48px 48px;
+    }
+    .hero-video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      opacity: 0.3;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero-text h1 {
+      font-size: 3.4rem;
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -1px;
+    }
+    .hero-text h1 i { color: #2d5a3e; font-style: normal; }
+    .hero-text p {
+      font-size: 1.2rem;
+      margin: 24px 0 32px;
+      color: #2e2e2e;
+      max-width: 480px;
+    }
+    .hero-badges {
+      display: flex;
+      gap: 24px;
+      margin-top: 30px;
+    }
+    .hero-badges span {
+      background: rgba(45, 90, 62, 0.08);
+      padding: 8px 18px;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    /* benefits */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 30px;
+      padding: 60px 0;
+    }
+    .benefit-card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 28px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      transition: 0.25s ease;
+      text-align: center;
+      border: 1px solid #f0ebe4;
+    }
+    .benefit-card i { font-size: 2.4rem; color: #2d5a3e; margin-bottom: 16px; }
+    .benefit-card h4 { font-weight: 600; margin-bottom: 6px; }
+
+    /* classes / programs */
+    .section-title {
+      font-size: 2.4rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      color: #4a4a4a;
+      margin-bottom: 40px;
+    }
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 28px;
+    }
+    .program-card {
+      background: white;
+      border-radius: 32px;
+      padding: 30px 24px;
+      transition: 0.2s;
+      border: 1px solid #ede8e0;
+    }
+    .program-card h3 { font-weight: 600; margin: 12px 0 6px; }
+    .program-card i { font-size: 2rem; color: #2d5a3e; }
+
+    /* trainers */
+    .trainer-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 30px;
+    }
+    .trainer-card {
+      background: white;
+      border-radius: 32px;
+      padding: 24px;
+      text-align: center;
+      border: 1px solid #ede8e0;
+    }
+    .trainer-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 16px;
+      border: 4px solid #f0ebe4;
+    }
+
+    /* schedule, gallery etc */
+    .schedule-table {
+      background: white;
+      border-radius: 32px;
+      padding: 30px;
+      border: 1px solid #ede8e0;
+    }
+    .schedule-table table { width: 100%; border-collapse: collapse; }
+    .schedule-table td { padding: 14px 8px; border-bottom: 1px solid #f0ebe4; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 20px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+    /* pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 28px;
+    }
+    .pricing-card {
+      background: white;
+      border-radius: 32px;
+      padding: 32px 24px;
+      border: 1px solid #ede8e0;
+      text-align: center;
+    }
+    .pricing-card .price { font-size: 2.4rem; font-weight: 700; color: #2d5a3e; }
+
+    /* contact & map */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 60px;
+      border: 1px solid #d6cec4;
+      font-family: inherit;
+      background: white;
+      transition: 0.2s;
+    }
+    .form-group textarea { border-radius: 28px; }
+
+    /* footer */
+    footer {
+      background: #1e1e1e;
+      color: #ccc;
+      padding: 50px 0 30px;
+      border-radius: 48px 48px 0 0;
+      margin-top: 60px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+    }
+    .footer-social i {
+      font-size: 1.4rem;
+      margin-right: 16px;
+      color: #ccc;
+      transition: 0.2s;
+    }
+    .footer-social i:hover { color: #2d5a3e; }
+
+    /* floating whatsapp/call */
+    .float-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      background: #25D366;
+      width: 60px;
+      height: 60px;
+      border-radius: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+      transition: 0.2s;
+    }
+    .float-btn.call {
+      right: 100px;
+      background: #2d5a3e;
+      box-shadow: 0 8px 24px rgba(45, 90, 62, 0.3);
+    }
+    .float-btn:hover { transform: scale(0.95); }
+
+    /* back to top */
+    .back-top {
+      position: fixed;
+      bottom: 100px;
+      right: 24px;
+      background: #1e1e1e;
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      opacity: 0.7;
+      transition: 0.2s;
+      z-index: 998;
+    }
+    .back-top:hover { opacity: 1; }
+
+    /* responsive */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; }
+      .benefits-grid { grid-template-columns: 1fr 1fr; }
+      .program-grid, .trainer-grid, .pricing-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .nav-links { display: none; }
+      .benefits-grid, .program-grid, .trainer-grid, .pricing-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .hero-text h1 { font-size: 2.4rem; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .float-btn.call { right: 80px; width: 50px; height: 50px; font-size: 1.4rem; }
+      .float-btn { width: 54px; height: 54px; font-size: 1.6rem; }
+    }
+    /* extra: soft scrolling, micro */
+    .fade-in { animation: fadeUp 0.6s ease both; }
+    @keyframes fadeUp { 0% { opacity:0; transform: translateY(20px); } 100% { opacity:1; transform: translateY(0); } }
+    .floating { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
+    .glass-card { background: rgba(255,255,255,0.5); backdrop-filter: blur(4px); }
+    hr { border: 0.5px solid #e0d8ce; margin: 40px 0; }
+  </style>
+</head>
+<body>
+  <!-- sticky navigation -->
+  <nav>
+    <div class="container nav-flex">
+      <div class="logo">Ātma<span>Yoga</span></div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <i class="fas fa-search"></i>
+        <a href="#contact" class="btn" style="padding: 8px 24px; font-size:0.9rem;">Free Trial</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  <section id="home" class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="https://videos.pexels.com/video-files/6218488/6218488-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+    </video>
+    <div class="container hero-content">
+      <div class="hero-text fade-in">
+        <h1>Elevate your <i>urban</i> practice</h1>
+        <p>Premium yoga studio in Mumbai. Authentic Indian instructors, modern wellness.</p>
+        <a href="#contact" class="btn">Book free trial <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+        <div class="hero-badges">
+          <span><i class="fas fa-star" style="color:#d4af37;"></i> 4.9 ★</span>
+          <span><i class="fas fa-users"></i> 200+ members</span>
+          <span><i class="fas fa-clock"></i> 6am – 9pm</span>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: center;">
+        <img src="https://images.pexels.com/photos/8436682/pexels-photo-8436682.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=2" alt="Indian yoga studio" style="border-radius: 48px; width: 100%; max-width: 500px; box-shadow: 0 20px 40px rgba(0,0,0,0.08);" />
+      </div>
+    </div>
+  </section>
+
+  <!-- benefits -->
+  <div class="container benefits-grid">
+    <div class="benefit-card glass fade-in"><i class="fas fa-spa"></i><h4>Holistic wellness</h4><p style="font-size:0.9rem; color:#4a4a4a;">Mind & body balance</p></div>
+    <div class="benefit-card glass fade-in"><i class="fas fa-chalkboard-teacher"></i><h4>Expert instructors</h4><p style="font-size:0.9rem; color:#4a4a4a;">Indian certified teachers</p></div>
+    <div class="benefit-card glass fade-in"><i class="fas fa-clock"></i><h4>Flexible schedules</h4><p style="font-size:0.9rem; color:#4a4a4a;">Morning & evening batches</p></div>
+    <div class="benefit-card glass fade-in"><i class="fas fa-leaf"></i><h4>Eco-conscious</h4><p style="font-size:0.9rem; color:#4a4a4a;">Sustainable studio</p></div>
+  </div>
+
+  <!-- about + why choose -->
+  <section id="about" class="container" style="padding: 20px 0 40px;">
+    <h2 class="section-title">About Ātma</h2>
+    <p class="section-sub">Where Mumbai's urban energy meets timeless yogic wisdom.</p>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+      <div><img src="https://images.pexels.com/photos/7759785/pexels-photo-7759785.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=2" style="border-radius: 32px; width:100%;" alt="yoga studio mumbai" /></div>
+      <div><h3 style="font-weight: 600;">Why choose us</h3><p>Floor-to-ceiling windows, natural light, premium mats, and a community that uplifts. Located in Bandra West.</p>
+      <div style="display: flex; gap: 20px; margin-top: 20px;"><i class="fas fa-check-circle" style="color:#2d5a3e;"></i> 200+ classes monthly</div>
+      <div style="display: flex; gap: 20px;"><i class="fas fa-check-circle" style="color:#2d5a3e;"></i> All levels welcome</div>
+      <a href="#" class="btn-outline btn" style="margin-top: 24px;">Explore our philosophy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- programs / classes -->
+  <section id="classes" class="container" style="padding: 40px 0;">
+    <h2 class="section-title">Our programs</h2>
+    <div class="program-grid">
+      <div class="program-card glass"><i class="fas fa-sun"></i><h3>Hatha Vinyasa</h3><p>Flow with breath & movement.</p></div>
+      <div class="program-card glass"><i class="fas fa-moon"></i><h3>Yin & Restore</h3><p>Deep stretch, calm nervous system.</p></div>
+      <div class="program-card glass"><i class="fas fa-heartbeat"></i><h3>Prenatal Yoga</h3><p>Nurture mother & baby.</p></div>
+    </div>
+  </section>
+
+  <!-- trainers -->
+  <section class="container" style="padding: 20px 0 40px;">
+    <h2 class="section-title">Our trainers</h2>
+    <div class="trainer-grid">
+      <div class="trainer-card"><img src="https://images.pexels.com/photos/8436609/pexels-photo-8436609.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="instructor" /><h4>Anjali Desai</h4><p>Hatha • 12 yrs</p></div>
+      <div class="trainer-card"><img src="https://images.pexels.com/photos/8436659/pexels-photo-8436659.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="instructor" /><h4>Rahul Khanna</h4><p>Vinyasa • 9 yrs</p></div>
+      <div class="trainer-card"><img src="https://images.pexels.com/photos/8436683/pexels-photo-8436683.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="instructor" /><h4>Priya Nair</h4><p>Yin & Meditation</p></div>
+    </div>
+  </section>
+
+  <!-- class schedule + gallery -->
+  <section class="container" style="padding: 20px 0;">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+      <div><h3>Weekly schedule</h3><div class="schedule-table"><table><tr><td>Mon</td><td>6:30am Hatha</td><td>5:30pm Vinyasa</td></tr><tr><td>Tue</td><td>7:00am Yin</td><td>6:00pm Restore</td></tr><tr><td>Wed</td><td>6:30am Hatha</td><td>5:30pm Prenatal</td></tr><tr><td>Thu</td><td>7:00am Vinyasa</td><td>6:00pm Yin</td></tr><tr><td>Fri</td><td>6:30am Hatha</td><td>5:30pm Vinyasa</td></tr><tr><td>Sat</td><td>8:00am Community</td><td>—</td></tr></table></div></div>
+      <div><h3>Gallery</h3><div class="gallery-grid" style="grid-template-columns: 1fr 1fr; gap: 12px;"><img src="https://images.pexels.com/photos/7759959/pexels-photo-7759959.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&dpr=2" alt="studio" /><img src="https://images.pexels.com/photos/8436651/pexels-photo-8436651.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&dpr=2" alt="class" /><img src="https://images.pexels.com/photos/8436607/pexels-photo-8436607.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&dpr=2" alt="yoga" /><img src="https://images.pexels.com/photos/8436680/pexels-photo-8436680.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&dpr=2" alt="meditation" /></div></div>
+    </div>
+  </section>
+
+  <!-- testimonials -->
+  <section id="testimonials" class="container" style="padding: 40px 0;"><h2>Student love</h2><div style="display: flex; gap: 20px; flex-wrap: wrap;"><div class="glass" style="padding: 24px; flex:1;"><i class="fas fa-star" style="color:#d4af37;"></i> “Best studio in Mumbai, authentic and luxurious.” – Meera S.</div><div class="glass" style="padding: 24px; flex:1;"><i class="fas fa-star" style="color:#d4af37;"></i> “Trainers are world-class, atmosphere is peaceful.” – Arjun R.</div></div></section>
+
+  <!-- pricing -->
+  <section id="pricing" class="container" style="padding: 20px 0;"><h2>Membership</h2><div class="pricing-grid"><div class="pricing-card"><h4>Drop-in</h4><div class="price">₹800</div><p>Single class</p></div><div class="pricing-card" style="border:2px solid #2d5a3e;"><h4>Monthly</h4><div class="price">₹6,500</div><p>Unlimited classes</p><a href="#" class="btn" style="padding:10px 28px;">Start</a></div><div class="pricing-card"><h4>Annual</h4><div class="price">₹65,000</div><p>Best value</p></div></div></section>
+
+  <!-- FAQ + contact + map -->
+  <section id="faq" class="container" style="padding: 20px 0;"><h2>FAQ</h2><div class="glass" style="padding: 20px;"><details><summary>What should I wear?</summary><p>Comfortable, breathable clothing. We provide mats.</p></details><details><summary>Are classes for beginners?</summary><p>Yes, all levels are welcome.</p></details></div></section>
+
+  <section id="contact" class="container" style="padding: 40px 0;">
+    <h2>Book a free trial</h2>
+    <div class="contact-grid">
+      <div><div class="glass" style="padding: 30px;"><form><div class="form-group"><input type="text" placeholder="Full name" /></div><div class="form-group"><input type="phone" placeholder="Phone" /></div><div class="form-group"><input type="email" placeholder="Email" /></div><div class="form-group"><input type="number" placeholder="Age" /></div><div class="form-group"><select><option>Preferred batch</option><option>Morning 6:30</option><option>Evening 5:30</option></select></div><div class="form-group"><textarea rows="2" placeholder="Message"></textarea></div><button class="btn">Send <i class="fas fa-arrow-right"></i></button></form></div></div>
+      <div><div class="glass" style="padding: 20px; height: 100%;"><iframe width="100%" height="250" style="border-radius:28px; border:0;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.705826790092!2d72.830673!3d19.075984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63f0b8f9b4b%3A0x8b7b2b1b0b9b0b9b!2sBandra%20West%2C%20Mumbai!5e0!3m2!1sen!2sin" loading="lazy"></iframe><p><i class="fas fa-map-pin"></i> 42, Pali Hill, Bandra West, Mumbai</p><p><i class="fas fa-phone"></i> +91 98765 43210</p></div></div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div><h4 style="color:white;">Ātma Yoga</h4><p>Premium urban wellness studio.</p><div class="footer-social"><i class="fab fa-instagram"></i><i class="fab fa-facebook"></i><i class="fab fa-youtube"></i></div></div>
+      <div><h5>Quick</h5><a href="#home">Home</a><br /><a href="#classes">Classes</a><br /><a href="#pricing">Pricing</a></div>
+      <div><h5>Support</h5><a href="#faq">FAQ</a><br /><a href="#contact">Contact</a><br /><a href="#">Privacy</a></div>
+      <div><h5>Newsletter</h5><input type="email" placeholder="Email" style="padding:12px; border-radius:60px; border:none; width:100%;" /><button style="margin-top:8px; background:#2d5a3e; border:none; color:white; padding:10px 20px; border-radius:60px;">Subscribe</button></div>
+    </div>
+    <div class="container" style="margin-top: 30px; border-top:1px solid #333; padding-top:20px; text-align:center; font-size:0.9rem;">© 2026 Ātma Yoga • Made in Mumbai</div>
+  </footer>
+
+  <!-- floating buttons -->
+  <a href="https://wa.me/919876543210" class="float-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a href="tel:+919876543210" class="float-btn call" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+  <a href="#home" class="back-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- smooth micro interactions (parallax-like) -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+</html>
